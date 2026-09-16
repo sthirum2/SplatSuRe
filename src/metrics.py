@@ -85,4 +85,5 @@ def evaluate(model_path):
 if __name__ == "__main__":
     parser = ArgumentParser()
     parser.add_argument("--model_path", "-m", required=True, type=str)
+    
     evaluate(parser.parse_args().model_path)

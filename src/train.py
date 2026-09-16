@@ -44,7 +44,7 @@ try:
 except:
     SPARSE_ADAM_AVAILABLE = False
 
-def training(dataset, opt, pipe, testing_iterations, saving_iterations, checkpoint_iterations, checkpoint, debug_from, upscale, skip_test=False):
+def training(dataset, opt, pipe, testing_iterations, saving_iterations, checkpoint_iterations, checkpoint, debug_from, upscale, skip_test=False, lr_dir="images"):
     background = torch.tensor([0, 0, 0], dtype=torch.float32, device="cuda")
     
     if not SPARSE_ADAM_AVAILABLE and opt.optimizer_type == "sparse_adam":
@@ -61,13 +61,13 @@ def training(dataset, opt, pipe, testing_iterations, saving_iterations, checkpoi
     for cam in scene.getTrainCameras():
         H, W = cam.image_height, cam.image_width
         h_lr, w_lr = round(H/upscale), round(W/upscale)
-        lr_img_ext = os.listdir(f"{dataset.source_path}/images/")[0].split('.')[-1]
+        lr_img_ext = os.listdir(f"{lr_dir}/")[0].split('.')[-1]
         image_name = cam.image_name
         image_name = ''.join(image_name.split('.')[:-1]) + f'.{lr_img_ext}'
-        lr_image = Image.open(f"{dataset.source_path}/images/" + image_name).resize((w_lr, h_lr))
+        lr_image = Image.open(f"{lr_dir}/" + image_name).resize((w_lr, h_lr))
         lr_image = torch.from_numpy(np.array(lr_image)).permute(2, 0, 1) / 255.0
         cam.lr = lr_image
-            
+
     if checkpoint:
         (model_params, first_iter) = torch.load(checkpoint, weights_only=False)
         gaussians.restore(model_params, opt)
@@ -80,6 +80,10 @@ def training(dataset, opt, pipe, testing_iterations, saving_iterations, checkpoi
 
     use_sparse_adam = opt.optimizer_type == "sparse_adam" and SPARSE_ADAM_AVAILABLE 
     depth_l1_weight = get_expon_lr_func(opt.depth_l1_weight_init, opt.depth_l1_weight_final, max_steps=opt.iterations)
+
+    # print(scene.getTrainCameras()[0].image_name)
+    # save_image(scene.getTrainCameras()[0].original_image, "tmp/original_image.png")
+    # save_image(scene.getTrainCameras()[0].lr, "tmp/lr_image.png")
 
     for cam in scene.getTrainCameras():
         if args.weight_maps_path is not None:
@@ -286,6 +290,7 @@ if __name__ == "__main__":
     parser.add_argument("--start_checkpoint", type=str, default = None)
     parser.add_argument("--img_ext", type=str, default = None)
     parser.add_argument("--weight_maps_path", type=str, default = None)
+    parser.add_argument("--lr_dir", type=str, default = "images")
     parser.add_argument("--gamma", type=float, default = 0.4)
     parser.add_argument("--render_debug", action='store_true', default=False)
     parser.add_argument("--upscale", type=int, default = 4)
@@ -307,7 +312,12 @@ if __name__ == "__main__":
     torch.autograd.set_detect_anomaly(args.detect_anomaly)
     dataset = lp.extract(args)
     dataset.img_ext = args.img_ext
-    training(dataset, op.extract(args), pp.extract(args), args.test_iterations, args.save_iterations, args.checkpoint_iterations, args.start_checkpoint, args.debug_from, args.upscale, skip_test=args.skip_test)
+    training(dataset, op.extract(args), pp.extract(args), args.test_iterations, args.save_iterations, args.checkpoint_iterations, args.start_checkpoint, args.debug_from, args.upscale, skip_test=args.skip_test, lr_dir=args.lr_dir)
 
     # All done
     print("\nTraining complete.")
+
+# For step 1, --lr_dir /home/sri/SplatSuRe/data/tandt/Museum_v2/images
+# For step 2, --lr_dir /home/sri/SplatSuRe/step1_Museum/Museum/train/ours_30000/renders 
+# For step 3, --lr_dir /home/sri/SplatSuRe/step2_Museum/Museum/train/ours_30000/renders 
+# For step 4, --lr_dir /home/sri/SplatSuRe/step3_Museum/Museum/train/ours_30000/renders 

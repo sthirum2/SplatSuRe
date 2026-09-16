@@ -35,3 +35,10 @@ baseline_Truck_run.log
 progressive_Truck_run.log
 baseline_Train_run.log
 progressive_Train_run.log
+check_*.png
+src/train_old_backup.py
+tmp/
+progressive_Leaktest_run.log
+outputs_baseline_*/
+outputs_gtcorrupt_*/
+outputs_leaktest_*/

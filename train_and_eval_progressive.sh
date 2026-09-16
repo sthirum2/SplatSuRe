@@ -15,7 +15,7 @@ stablesr_ckpt=stablesr_turbo.ckpt
 vqgan_ckpt=vqgan_cfw_00011.ckpt
 ddpm_steps=4
 
-if [[ $scene = @(Auditorium|Ignatius|Palace|Ballroom|Courthouse|Panther|Barn|Lighthouse|Playground|Courtroom|M60|Temple|Caterpillar|Family|Meetingroom|Train|Francis|Truck|Church|Horse|Museum) ]]; then
+if [[ $scene = @(Auditorium|Ignatius|Palace|Ballroom|Courthouse|Panther|Barn|Lighthouse|Playground|Courtroom|M60|Temple|Caterpillar|Family|Meetingroom|Train|Francis|Truck|Church|Horse|Museum|Leaktest) ]]; then
   data_dir=data/tandt/${scene}_v2
 fi
 if [[ $scene = @(bicycle|bonsai|counter|flowers|garden|kitchen|room|stump|treehill) ]]; then
@@ -98,7 +98,13 @@ for step in $(seq 1 ${n_steps}); do
   PYTHONPATH=. python src/weight_maps.py -s ${data_dir} -m ${lr_model} -r ${r} --eval --weight_maps_dirname ${weight_maps_dirname} --ratio_threshold ${ratio_threshold} $( [[ $step -gt 1 ]] && echo "--images ${sr_images_dir}" )
 
   # Train SR model                 
-  PYTHONPATH=. python src/train.py -s ${data_dir} -m ${sr_model} -r 1 --eval --skip_test --images ${sr_images_dir} --img_ext jpg --upscale ${upscale} --weight_maps_path ${lr_model}/${weight_maps_dirname}
+  if [[ $step -eq 1 ]]; then
+    lr_dir_path="${data_dir}/images"
+  else
+    lr_dir_path="step$((step - 1))_${scene}/${scene}/train/ours_30000/renders"
+  fi
+
+  PYTHONPATH=. python src/train.py -s ${data_dir} -m ${sr_model} -r 1 --eval --skip_test --images ${sr_images_dir} --img_ext jpg --upscale ${upscale} --weight_maps_path ${lr_model}/${weight_maps_dirname} --lr_dir ${lr_dir_path}
 
   # Render at this step's target resolution ---
   # render.py's own test/ours_30000/{renders,gt} pair already compares against
