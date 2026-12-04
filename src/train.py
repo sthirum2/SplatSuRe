@@ -12,7 +12,7 @@
 import os
 import torch
 from random import randint
-from utils.loss_utils import ssim, weighted_ssim
+from utils.loss_utils import normalized_weighted_mean, ssim, weighted_ssim
 from gaussian_renderer import render, network_gui
 import sys
 from scene import Scene, GaussianModel
@@ -165,7 +165,11 @@ def training(dataset, opt, pipe, testing_iterations, saving_iterations, checkpoi
         sr_weight = getattr(viewpoint_cam, 'sr_weight_map', None)
 
         if sr_weight is not None:
-            Ll1_sr = (torch.abs((image - gt_sr)) * sr_weight.unsqueeze(0)).mean()
+            if args.normalize_sr_weights:
+                sr_l1_per_pixel = torch.abs(image - gt_sr).mean(dim=0)
+                Ll1_sr = normalized_weighted_mean(sr_l1_per_pixel, sr_weight)
+            else:
+                Ll1_sr = (torch.abs((image - gt_sr)) * sr_weight.unsqueeze(0)).mean()
         else:
             Ll1_sr = torch.abs(image - gt_sr).mean()
             sr_weight = torch.ones((gt_sr.shape[1], gt_sr.shape[2]), device="cuda")
@@ -173,8 +177,20 @@ def training(dataset, opt, pipe, testing_iterations, saving_iterations, checkpoi
         Ll1_lr = (torch.abs(render_lr - viewpoint_cam.lr.cuda())).mean() 
         Ll1 = args.gamma * Ll1_sr + (1 - args.gamma) * Ll1_lr
         
-        ssim_val_sr = weighted_ssim(image, gt_sr, sr_weight)
-        ssim_val_lr = ssim(render_lr, viewpoint_cam.lr.cuda()) 
+        ssim_val_sr = weighted_ssim(
+            image,
+            gt_sr,
+            sr_weight,
+            window_size=args.ssim_window_size,
+            normalize_weights=args.normalize_sr_weights,
+            window_sigma=args.ssim_window_sigma,
+        )
+        ssim_val_lr = ssim(
+            render_lr,
+            viewpoint_cam.lr.cuda(),
+            window_size=args.ssim_window_size,
+            window_sigma=args.ssim_window_sigma,
+        )
         ssim_value = args.gamma * ssim_val_sr + (1 - args.gamma) * ssim_val_lr
 
         loss = (1.0 - opt.lambda_dssim) * Ll1 + opt.lambda_dssim * (1.0 - ssim_value)
@@ -292,6 +308,9 @@ if __name__ == "__main__":
     parser.add_argument("--weight_maps_path", type=str, default = None)
     parser.add_argument("--lr_dir", type=str, default = "images")
     parser.add_argument("--gamma", type=float, default = 0.4)
+    parser.add_argument("--normalize_sr_weights", action="store_true", default=False)
+    parser.add_argument("--ssim_window_size", type=int, default=11)
+    parser.add_argument("--ssim_window_sigma", type=float, default=1.5)
     parser.add_argument("--render_debug", action='store_true', default=False)
     parser.add_argument("--upscale", type=int, default = 4)
     parser.add_argument("--no_sr", action='store_true', default=False)
@@ -299,6 +318,10 @@ if __name__ == "__main__":
     parser.add_argument("--skip_test", action='store_true', default=False)
 
     args = parser.parse_args(sys.argv[1:])
+    if args.ssim_window_size < 1 or args.ssim_window_size % 2 == 0:
+        parser.error("--ssim_window_size must be a positive odd integer")
+    if args.ssim_window_sigma <= 0:
+        parser.error("--ssim_window_sigma must be positive")
     args.save_iterations.append(args.iterations)
     
     print("Optimizing " + args.model_path)

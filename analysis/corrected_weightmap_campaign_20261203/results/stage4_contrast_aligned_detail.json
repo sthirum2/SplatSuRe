@@ -1,0 +1,972 @@
+{
+  "B": {
+    "per_camera": {
+      "00001.png": {
+        "contrast_aligned_fine_luma_mae": 0.011281406506896019,
+        "low_luma_mae": 0.08712084591388702,
+        "luminance_gain": 0.9664754717031574
+      },
+      "00009.png": {
+        "contrast_aligned_fine_luma_mae": 0.018344586715102196,
+        "low_luma_mae": 0.05347282066941261,
+        "luminance_gain": 1.008200143523376
+      },
+      "00017.png": {
+        "contrast_aligned_fine_luma_mae": 0.018004795536398888,
+        "low_luma_mae": 0.05432616546750069,
+        "luminance_gain": 0.9925353554473667
+      },
+      "00025.png": {
+        "contrast_aligned_fine_luma_mae": 0.016961904242634773,
+        "low_luma_mae": 0.06077306345105171,
+        "luminance_gain": 0.9451289112249049
+      },
+      "00033.png": {
+        "contrast_aligned_fine_luma_mae": 0.014735054224729538,
+        "low_luma_mae": 0.05036495253443718,
+        "luminance_gain": 0.9617116727935284
+      },
+      "00041.png": {
+        "contrast_aligned_fine_luma_mae": 0.017423873767256737,
+        "low_luma_mae": 0.06096484139561653,
+        "luminance_gain": 0.9711738392586375
+      },
+      "00049.png": {
+        "contrast_aligned_fine_luma_mae": 0.013546271249651909,
+        "low_luma_mae": 0.09774921834468842,
+        "luminance_gain": 0.9162037971346019
+      },
+      "00057.png": {
+        "contrast_aligned_fine_luma_mae": 0.015280749648809433,
+        "low_luma_mae": 0.0841880589723587,
+        "luminance_gain": 0.9460220293398283
+      },
+      "00065.png": {
+        "contrast_aligned_fine_luma_mae": 0.014405225403606892,
+        "low_luma_mae": 0.07268301397562027,
+        "luminance_gain": 1.037654635593993
+      },
+      "00073.png": {
+        "contrast_aligned_fine_luma_mae": 0.021519528701901436,
+        "low_luma_mae": 0.09794338792562485,
+        "luminance_gain": 1.1155234237060192
+      },
+      "00081.png": {
+        "contrast_aligned_fine_luma_mae": 0.013737082481384277,
+        "low_luma_mae": 0.1566195785999298,
+        "luminance_gain": 1.1332490361722976
+      },
+      "00089.png": {
+        "contrast_aligned_fine_luma_mae": 0.010810633189976215,
+        "low_luma_mae": 0.06569588929414749,
+        "luminance_gain": 1.0157557505934192
+      },
+      "00105.png": {
+        "contrast_aligned_fine_luma_mae": 0.018926963210105896,
+        "low_luma_mae": 0.08170601725578308,
+        "luminance_gain": 1.024893058949267
+      },
+      "00113.png": {
+        "contrast_aligned_fine_luma_mae": 0.017700813710689545,
+        "low_luma_mae": 0.063297800719738,
+        "luminance_gain": 0.9857164649344081
+      },
+      "00121.png": {
+        "contrast_aligned_fine_luma_mae": 0.019614260643720627,
+        "low_luma_mae": 0.05905948951840401,
+        "luminance_gain": 0.9842729952932568
+      },
+      "00129.png": {
+        "contrast_aligned_fine_luma_mae": 0.012895602732896805,
+        "low_luma_mae": 0.06282437592744827,
+        "luminance_gain": 0.9917950235802067
+      },
+      "00137.png": {
+        "contrast_aligned_fine_luma_mae": 0.0180438794195652,
+        "low_luma_mae": 0.060879919677972794,
+        "luminance_gain": 0.9888623685887884
+      },
+      "00145.png": {
+        "contrast_aligned_fine_luma_mae": 0.017993934452533722,
+        "low_luma_mae": 0.06645282357931137,
+        "luminance_gain": 1.0449149088602698
+      },
+      "00153.png": {
+        "contrast_aligned_fine_luma_mae": 0.015200944617390633,
+        "low_luma_mae": 0.09582963585853577,
+        "luminance_gain": 1.1164264680351177
+      },
+      "00161.png": {
+        "contrast_aligned_fine_luma_mae": 0.016743963584303856,
+        "low_luma_mae": 0.0681527704000473,
+        "luminance_gain": 1.0221585075449402
+      },
+      "00169.png": {
+        "contrast_aligned_fine_luma_mae": 0.01639046147465706,
+        "low_luma_mae": 0.06359323859214783,
+        "luminance_gain": 0.955089908895868
+      },
+      "00177.png": {
+        "contrast_aligned_fine_luma_mae": 0.016809768974781036,
+        "low_luma_mae": 0.09486709535121918,
+        "luminance_gain": 1.1018611384527952
+      },
+      "00185.png": {
+        "contrast_aligned_fine_luma_mae": 0.013732667081058025,
+        "low_luma_mae": 0.06283841282129288,
+        "luminance_gain": 0.9644357514055669
+      },
+      "00193.png": {
+        "contrast_aligned_fine_luma_mae": 0.017883069813251495,
+        "low_luma_mae": 0.07294341921806335,
+        "luminance_gain": 0.9813231662677455
+      },
+      "00201.png": {
+        "contrast_aligned_fine_luma_mae": 0.014967854134738445,
+        "low_luma_mae": 0.10938951373100281,
+        "luminance_gain": 0.9685890589817262
+      },
+      "00209.png": {
+        "contrast_aligned_fine_luma_mae": 0.01744455099105835,
+        "low_luma_mae": 0.062784343957901,
+        "luminance_gain": 0.9872680868345663
+      },
+      "00217.png": {
+        "contrast_aligned_fine_luma_mae": 0.016139406710863113,
+        "low_luma_mae": 0.10089188069105148,
+        "luminance_gain": 0.8904566266526364
+      },
+      "00225.png": {
+        "contrast_aligned_fine_luma_mae": 0.019790589809417725,
+        "low_luma_mae": 0.06793262809515,
+        "luminance_gain": 0.9749925672140288
+      },
+      "00233.png": {
+        "contrast_aligned_fine_luma_mae": 0.013491272926330566,
+        "low_luma_mae": 0.07913345843553543,
+        "luminance_gain": 0.8710559019482917
+      },
+      "00241.png": {
+        "contrast_aligned_fine_luma_mae": 0.021539604291319847,
+        "low_luma_mae": 0.06249102205038071,
+        "luminance_gain": 1.0257504753978461
+      },
+      "00249.png": {
+        "contrast_aligned_fine_luma_mae": 0.023859113454818726,
+        "low_luma_mae": 0.07536391913890839,
+        "luminance_gain": 1.1782083097182854
+      },
+      "00257.png": {
+        "contrast_aligned_fine_luma_mae": 0.011831334792077541,
+        "low_luma_mae": 0.08321188390254974,
+        "luminance_gain": 0.8495624461484284
+      },
+      "00265.png": {
+        "contrast_aligned_fine_luma_mae": 0.015733905136585236,
+        "low_luma_mae": 0.05918234586715698,
+        "luminance_gain": 0.9922643000187681
+      },
+      "00273.png": {
+        "contrast_aligned_fine_luma_mae": 0.02274596318602562,
+        "low_luma_mae": 0.05947978049516678,
+        "luminance_gain": 1.0674398692668479
+      },
+      "00281.png": {
+        "contrast_aligned_fine_luma_mae": 0.017378827556967735,
+        "low_luma_mae": 0.057339586317539215,
+        "luminance_gain": 1.0565726947841207
+      },
+      "00289.png": {
+        "contrast_aligned_fine_luma_mae": 0.023016320541501045,
+        "low_luma_mae": 0.07722622901201248,
+        "luminance_gain": 0.8486909783531336
+      },
+      "00297.png": {
+        "contrast_aligned_fine_luma_mae": 0.018567051738500595,
+        "low_luma_mae": 0.05657424032688141,
+        "luminance_gain": 1.0746273786444152
+      }
+    },
+    "aggregate": {
+      "contrast_aligned_fine_luma_mae": 0.016878195585229912,
+      "low_luma_mae": 0.07419858560771556,
+      "luminance_gain": 0.9988341221962829
+    }
+  },
+  "A": {
+    "per_camera": {
+      "00001.png": {
+        "contrast_aligned_fine_luma_mae": 0.011210239492356777,
+        "low_luma_mae": 0.07866160571575165,
+        "luminance_gain": 0.8820212517379619
+      },
+      "00009.png": {
+        "contrast_aligned_fine_luma_mae": 0.01841842569410801,
+        "low_luma_mae": 0.054834477603435516,
+        "luminance_gain": 0.9890378999681394
+      },
+      "00017.png": {
+        "contrast_aligned_fine_luma_mae": 0.01809082180261612,
+        "low_luma_mae": 0.05081089213490486,
+        "luminance_gain": 0.9829859859344587
+      },
+      "00025.png": {
+        "contrast_aligned_fine_luma_mae": 0.016979997977614403,
+        "low_luma_mae": 0.05719372630119324,
+        "luminance_gain": 0.9332952260654116
+      },
+      "00033.png": {
+        "contrast_aligned_fine_luma_mae": 0.014780121855437756,
+        "low_luma_mae": 0.05583497881889343,
+        "luminance_gain": 0.9777292705841536
+      },
+      "00041.png": {
+        "contrast_aligned_fine_luma_mae": 0.017476053908467293,
+        "low_luma_mae": 0.05459750443696976,
+        "luminance_gain": 0.9702625067190127
+      },
+      "00049.png": {
+        "contrast_aligned_fine_luma_mae": 0.013552497141063213,
+        "low_luma_mae": 0.09698369354009628,
+        "luminance_gain": 0.8844741503472698
+      },
+      "00057.png": {
+        "contrast_aligned_fine_luma_mae": 0.015370015986263752,
+        "low_luma_mae": 0.07399078458547592,
+        "luminance_gain": 0.9747042799478368
+      },
+      "00065.png": {
+        "contrast_aligned_fine_luma_mae": 0.01448053028434515,
+        "low_luma_mae": 0.08573856949806213,
+        "luminance_gain": 1.0103721905859224
+      },
+      "00073.png": {
+        "contrast_aligned_fine_luma_mae": 0.021600350737571716,
+        "low_luma_mae": 0.09403444081544876,
+        "luminance_gain": 1.044622722948412
+      },
+      "00081.png": {
+        "contrast_aligned_fine_luma_mae": 0.013789013959467411,
+        "low_luma_mae": 0.14230990409851074,
+        "luminance_gain": 1.0772351761294823
+      },
+      "00089.png": {
+        "contrast_aligned_fine_luma_mae": 0.010869874618947506,
+        "low_luma_mae": 0.07228514552116394,
+        "luminance_gain": 1.0525735705707044
+      },
+      "00105.png": {
+        "contrast_aligned_fine_luma_mae": 0.01904347538948059,
+        "low_luma_mae": 0.0773480162024498,
+        "luminance_gain": 0.9607133332683088
+      },
+      "00113.png": {
+        "contrast_aligned_fine_luma_mae": 0.017772607505321503,
+        "low_luma_mae": 0.06298958510160446,
+        "luminance_gain": 1.009102008298815
+      },
+      "00121.png": {
+        "contrast_aligned_fine_luma_mae": 0.01972426101565361,
+        "low_luma_mae": 0.05865557864308357,
+        "luminance_gain": 0.9790747724902915
+      },
+      "00129.png": {
+        "contrast_aligned_fine_luma_mae": 0.012946177273988724,
+        "low_luma_mae": 0.06945782899856567,
+        "luminance_gain": 0.9490204885540682
+      },
+      "00137.png": {
+        "contrast_aligned_fine_luma_mae": 0.018443427979946136,
+        "low_luma_mae": 0.06615521758794785,
+        "luminance_gain": 1.002397910938461
+      },
+      "00145.png": {
+        "contrast_aligned_fine_luma_mae": 0.018224524334073067,
+        "low_luma_mae": 0.06852607429027557,
+        "luminance_gain": 1.000881263804287
+      },
+      "00153.png": {
+        "contrast_aligned_fine_luma_mae": 0.015402239747345448,
+        "low_luma_mae": 0.08456487208604813,
+        "luminance_gain": 1.1275885097241969
+      },
+      "00161.png": {
+        "contrast_aligned_fine_luma_mae": 0.01692255400121212,
+        "low_luma_mae": 0.07097228616476059,
+        "luminance_gain": 1.03054735895251
+      },
+      "00169.png": {
+        "contrast_aligned_fine_luma_mae": 0.016492748633027077,
+        "low_luma_mae": 0.06625416874885559,
+        "luminance_gain": 0.9627060942506341
+      },
+      "00177.png": {
+        "contrast_aligned_fine_luma_mae": 0.01684257946908474,
+        "low_luma_mae": 0.09105954319238663,
+        "luminance_gain": 1.11252920923612
+      },
+      "00185.png": {
+        "contrast_aligned_fine_luma_mae": 0.014094877988100052,
+        "low_luma_mae": 0.0631035640835762,
+        "luminance_gain": 0.9916114612870738
+      },
+      "00193.png": {
+        "contrast_aligned_fine_luma_mae": 0.018264291808009148,
+        "low_luma_mae": 0.07563511282205582,
+        "luminance_gain": 0.9534119962852275
+      },
+      "00201.png": {
+        "contrast_aligned_fine_luma_mae": 0.01501775998622179,
+        "low_luma_mae": 0.1093234121799469,
+        "luminance_gain": 0.97341357204866
+      },
+      "00209.png": {
+        "contrast_aligned_fine_luma_mae": 0.017464792355895042,
+        "low_luma_mae": 0.06506319344043732,
+        "luminance_gain": 1.023894074547456
+      },
+      "00217.png": {
+        "contrast_aligned_fine_luma_mae": 0.016297442838549614,
+        "low_luma_mae": 0.10231339186429977,
+        "luminance_gain": 0.915165969741843
+      },
+      "00225.png": {
+        "contrast_aligned_fine_luma_mae": 0.02017824910581112,
+        "low_luma_mae": 0.07245230674743652,
+        "luminance_gain": 0.9482271984380884
+      },
+      "00233.png": {
+        "contrast_aligned_fine_luma_mae": 0.013684975914657116,
+        "low_luma_mae": 0.08878546953201294,
+        "luminance_gain": 0.8382579991695068
+      },
+      "00241.png": {
+        "contrast_aligned_fine_luma_mae": 0.02192109450697899,
+        "low_luma_mae": 0.06051906198263168,
+        "luminance_gain": 1.0251204595927057
+      },
+      "00249.png": {
+        "contrast_aligned_fine_luma_mae": 0.024151286110281944,
+        "low_luma_mae": 0.07225319743156433,
+        "luminance_gain": 1.187192315333299
+      },
+      "00257.png": {
+        "contrast_aligned_fine_luma_mae": 0.011874198913574219,
+        "low_luma_mae": 0.08198166638612747,
+        "luminance_gain": 0.8540291416399535
+      },
+      "00265.png": {
+        "contrast_aligned_fine_luma_mae": 0.015873461961746216,
+        "low_luma_mae": 0.06594526022672653,
+        "luminance_gain": 0.9769980416506747
+      },
+      "00273.png": {
+        "contrast_aligned_fine_luma_mae": 0.0229957215487957,
+        "low_luma_mae": 0.06172400340437889,
+        "luminance_gain": 0.9861792044776054
+      },
+      "00281.png": {
+        "contrast_aligned_fine_luma_mae": 0.01744685135781765,
+        "low_luma_mae": 0.07214858382940292,
+        "luminance_gain": 1.1092362853839812
+      },
+      "00289.png": {
+        "contrast_aligned_fine_luma_mae": 0.0231548510491848,
+        "low_luma_mae": 0.077609583735466,
+        "luminance_gain": 0.8529069840705465
+      },
+      "00297.png": {
+        "contrast_aligned_fine_luma_mae": 0.018897034227848053,
+        "low_luma_mae": 0.0600108727812767,
+        "luminance_gain": 1.0459034601862873
+      }
+    },
+    "aggregate": {
+      "contrast_aligned_fine_luma_mae": 0.017020254823807125,
+      "low_luma_mae": 0.07465209660900606,
+      "luminance_gain": 0.9890654958083613
+    }
+  },
+  "D": {
+    "per_camera": {
+      "00001.png": {
+        "contrast_aligned_fine_luma_mae": 0.011168045923113823,
+        "low_luma_mae": 0.07505720853805542,
+        "luminance_gain": 0.9647849317813617
+      },
+      "00009.png": {
+        "contrast_aligned_fine_luma_mae": 0.018510418012738228,
+        "low_luma_mae": 0.04974178597331047,
+        "luminance_gain": 0.9911004806076437
+      },
+      "00017.png": {
+        "contrast_aligned_fine_luma_mae": 0.01800359971821308,
+        "low_luma_mae": 0.05691128596663475,
+        "luminance_gain": 1.0138725345518573
+      },
+      "00025.png": {
+        "contrast_aligned_fine_luma_mae": 0.01693306490778923,
+        "low_luma_mae": 0.06571650505065918,
+        "luminance_gain": 0.9417503831065942
+      },
+      "00033.png": {
+        "contrast_aligned_fine_luma_mae": 0.014750432223081589,
+        "low_luma_mae": 0.0536835677921772,
+        "luminance_gain": 0.9392097529480381
+      },
+      "00041.png": {
+        "contrast_aligned_fine_luma_mae": 0.01752234622836113,
+        "low_luma_mae": 0.05623418837785721,
+        "luminance_gain": 0.9483860104548558
+      },
+      "00049.png": {
+        "contrast_aligned_fine_luma_mae": 0.013494759798049927,
+        "low_luma_mae": 0.10649735480546951,
+        "luminance_gain": 0.8582452376668265
+      },
+      "00057.png": {
+        "contrast_aligned_fine_luma_mae": 0.015271312557160854,
+        "low_luma_mae": 0.07550365477800369,
+        "luminance_gain": 0.9775588719213023
+      },
+      "00065.png": {
+        "contrast_aligned_fine_luma_mae": 0.014451194554567337,
+        "low_luma_mae": 0.08353143185377121,
+        "luminance_gain": 1.0630976716649627
+      },
+      "00073.png": {
+        "contrast_aligned_fine_luma_mae": 0.021622490137815475,
+        "low_luma_mae": 0.10686347633600235,
+        "luminance_gain": 1.1348189755492584
+      },
+      "00081.png": {
+        "contrast_aligned_fine_luma_mae": 0.01361909881234169,
+        "low_luma_mae": 0.1492655873298645,
+        "luminance_gain": 1.0624249295348986
+      },
+      "00089.png": {
+        "contrast_aligned_fine_luma_mae": 0.010793839581310749,
+        "low_luma_mae": 0.06634551286697388,
+        "luminance_gain": 1.0901110200504462
+      },
+      "00105.png": {
+        "contrast_aligned_fine_luma_mae": 0.01899273693561554,
+        "low_luma_mae": 0.07489779591560364,
+        "luminance_gain": 1.0331003025563563
+      },
+      "00113.png": {
+        "contrast_aligned_fine_luma_mae": 0.017713414505124092,
+        "low_luma_mae": 0.06693706661462784,
+        "luminance_gain": 0.9902284693073949
+      },
+      "00121.png": {
+        "contrast_aligned_fine_luma_mae": 0.01955842785537243,
+        "low_luma_mae": 0.059240732342004776,
+        "luminance_gain": 1.0003309178860313
+      },
+      "00129.png": {
+        "contrast_aligned_fine_luma_mae": 0.012760602869093418,
+        "low_luma_mae": 0.07268375158309937,
+        "luminance_gain": 0.9577915209865249
+      },
+      "00137.png": {
+        "contrast_aligned_fine_luma_mae": 0.017939181998372078,
+        "low_luma_mae": 0.06027350574731827,
+        "luminance_gain": 0.9988286030119893
+      },
+      "00145.png": {
+        "contrast_aligned_fine_luma_mae": 0.017872627824544907,
+        "low_luma_mae": 0.06630896031856537,
+        "luminance_gain": 1.0420808762836051
+      },
+      "00153.png": {
+        "contrast_aligned_fine_luma_mae": 0.015034966170787811,
+        "low_luma_mae": 0.08989884704351425,
+        "luminance_gain": 1.1465540182727436
+      },
+      "00161.png": {
+        "contrast_aligned_fine_luma_mae": 0.01672462187707424,
+        "low_luma_mae": 0.0703970417380333,
+        "luminance_gain": 1.0307100225966879
+      },
+      "00169.png": {
+        "contrast_aligned_fine_luma_mae": 0.01639668084681034,
+        "low_luma_mae": 0.06367333978414536,
+        "luminance_gain": 0.9650956720050188
+      },
+      "00177.png": {
+        "contrast_aligned_fine_luma_mae": 0.01689205691218376,
+        "low_luma_mae": 0.08923333883285522,
+        "luminance_gain": 1.1035349248054944
+      },
+      "00185.png": {
+        "contrast_aligned_fine_luma_mae": 0.013674578629434109,
+        "low_luma_mae": 0.06534238904714584,
+        "luminance_gain": 0.9862462432160634
+      },
+      "00193.png": {
+        "contrast_aligned_fine_luma_mae": 0.017738142982125282,
+        "low_luma_mae": 0.07716386020183563,
+        "luminance_gain": 0.9887604470671625
+      },
+      "00201.png": {
+        "contrast_aligned_fine_luma_mae": 0.014941835775971413,
+        "low_luma_mae": 0.10926053673028946,
+        "luminance_gain": 0.9933825302795437
+      },
+      "00209.png": {
+        "contrast_aligned_fine_luma_mae": 0.017470164224505424,
+        "low_luma_mae": 0.06493385881185532,
+        "luminance_gain": 1.019308595977811
+      },
+      "00217.png": {
+        "contrast_aligned_fine_luma_mae": 0.016351833939552307,
+        "low_luma_mae": 0.10046584159135818,
+        "luminance_gain": 0.9339832195981921
+      },
+      "00225.png": {
+        "contrast_aligned_fine_luma_mae": 0.01959695667028427,
+        "low_luma_mae": 0.0704294741153717,
+        "luminance_gain": 0.9821867864069698
+      },
+      "00233.png": {
+        "contrast_aligned_fine_luma_mae": 0.013396106660366058,
+        "low_luma_mae": 0.08707867562770844,
+        "luminance_gain": 0.8453110521953451
+      },
+      "00241.png": {
+        "contrast_aligned_fine_luma_mae": 0.02149895764887333,
+        "low_luma_mae": 0.06324133276939392,
+        "luminance_gain": 0.9785830959116735
+      },
+      "00249.png": {
+        "contrast_aligned_fine_luma_mae": 0.023925580084323883,
+        "low_luma_mae": 0.0693865418434143,
+        "luminance_gain": 1.0768389284766233
+      },
+      "00257.png": {
+        "contrast_aligned_fine_luma_mae": 0.011922084726393223,
+        "low_luma_mae": 0.08398653566837311,
+        "luminance_gain": 0.8341777140928284
+      },
+      "00265.png": {
+        "contrast_aligned_fine_luma_mae": 0.015668312087655067,
+        "low_luma_mae": 0.0584164597094059,
+        "luminance_gain": 0.9690799467669527
+      },
+      "00273.png": {
+        "contrast_aligned_fine_luma_mae": 0.022767093032598495,
+        "low_luma_mae": 0.061906762421131134,
+        "luminance_gain": 1.0121252105753704
+      },
+      "00281.png": {
+        "contrast_aligned_fine_luma_mae": 0.017261207103729248,
+        "low_luma_mae": 0.07079340517520905,
+        "luminance_gain": 1.1132065205305748
+      },
+      "00289.png": {
+        "contrast_aligned_fine_luma_mae": 0.023206226527690887,
+        "low_luma_mae": 0.08741793781518936,
+        "luminance_gain": 0.8209589705352512
+      },
+      "00297.png": {
+        "contrast_aligned_fine_luma_mae": 0.018454544246196747,
+        "low_luma_mae": 0.05364515259861946,
+        "luminance_gain": 1.0112173949501155
+      }
+    },
+    "aggregate": {
+      "contrast_aligned_fine_luma_mae": 0.01686214985376274,
+      "low_luma_mae": 0.07519904604634724,
+      "luminance_gain": 0.9951076428143343
+    }
+  },
+  "E": {
+    "per_camera": {
+      "00001.png": {
+        "contrast_aligned_fine_luma_mae": 0.011203273199498653,
+        "low_luma_mae": 0.07751267403364182,
+        "luminance_gain": 0.947284851389693
+      },
+      "00009.png": {
+        "contrast_aligned_fine_luma_mae": 0.01849549263715744,
+        "low_luma_mae": 0.05423155054450035,
+        "luminance_gain": 0.9908513266288957
+      },
+      "00017.png": {
+        "contrast_aligned_fine_luma_mae": 0.017997439950704575,
+        "low_luma_mae": 0.05332100763916969,
+        "luminance_gain": 0.9888272387509354
+      },
+      "00025.png": {
+        "contrast_aligned_fine_luma_mae": 0.016930140554904938,
+        "low_luma_mae": 0.06555760651826859,
+        "luminance_gain": 0.9461745336244292
+      },
+      "00033.png": {
+        "contrast_aligned_fine_luma_mae": 0.014787357300519943,
+        "low_luma_mae": 0.05135729908943176,
+        "luminance_gain": 0.9411967908629076
+      },
+      "00041.png": {
+        "contrast_aligned_fine_luma_mae": 0.01752573996782303,
+        "low_luma_mae": 0.0560578927397728,
+        "luminance_gain": 0.9553591301354517
+      },
+      "00049.png": {
+        "contrast_aligned_fine_luma_mae": 0.013448862358927727,
+        "low_luma_mae": 0.1101280227303505,
+        "luminance_gain": 0.8376316039503139
+      },
+      "00057.png": {
+        "contrast_aligned_fine_luma_mae": 0.015295329503715038,
+        "low_luma_mae": 0.0787573829293251,
+        "luminance_gain": 0.9585512573858652
+      },
+      "00065.png": {
+        "contrast_aligned_fine_luma_mae": 0.014389422722160816,
+        "low_luma_mae": 0.08718275278806686,
+        "luminance_gain": 1.0665971351427341
+      },
+      "00073.png": {
+        "contrast_aligned_fine_luma_mae": 0.021691998466849327,
+        "low_luma_mae": 0.10578572005033493,
+        "luminance_gain": 1.0997438257531038
+      },
+      "00081.png": {
+        "contrast_aligned_fine_luma_mae": 0.013624075800180435,
+        "low_luma_mae": 0.16429269313812256,
+        "luminance_gain": 1.139132398255447
+      },
+      "00089.png": {
+        "contrast_aligned_fine_luma_mae": 0.010802730917930603,
+        "low_luma_mae": 0.06360175460577011,
+        "luminance_gain": 1.0531424539527816
+      },
+      "00105.png": {
+        "contrast_aligned_fine_luma_mae": 0.01908852346241474,
+        "low_luma_mae": 0.0764331966638565,
+        "luminance_gain": 1.0694348102972702
+      },
+      "00113.png": {
+        "contrast_aligned_fine_luma_mae": 0.01778021641075611,
+        "low_luma_mae": 0.05957363173365593,
+        "luminance_gain": 1.0490217821278331
+      },
+      "00121.png": {
+        "contrast_aligned_fine_luma_mae": 0.01965438388288021,
+        "low_luma_mae": 0.05750773847103119,
+        "luminance_gain": 0.9701242143021409
+      },
+      "00129.png": {
+        "contrast_aligned_fine_luma_mae": 0.012733598239719868,
+        "low_luma_mae": 0.06763835996389389,
+        "luminance_gain": 0.9458307560927977
+      },
+      "00137.png": {
+        "contrast_aligned_fine_luma_mae": 0.0178300142288208,
+        "low_luma_mae": 0.06035060063004494,
+        "luminance_gain": 0.9833485464907429
+      },
+      "00145.png": {
+        "contrast_aligned_fine_luma_mae": 0.01781548745930195,
+        "low_luma_mae": 0.06311572343111038,
+        "luminance_gain": 1.0237055836181457
+      },
+      "00153.png": {
+        "contrast_aligned_fine_luma_mae": 0.015043782070279121,
+        "low_luma_mae": 0.0884021446108818,
+        "luminance_gain": 1.1003941933986912
+      },
+      "00161.png": {
+        "contrast_aligned_fine_luma_mae": 0.016684073954820633,
+        "low_luma_mae": 0.07063962519168854,
+        "luminance_gain": 1.0173019046493288
+      },
+      "00169.png": {
+        "contrast_aligned_fine_luma_mae": 0.016286486759781837,
+        "low_luma_mae": 0.06421121209859848,
+        "luminance_gain": 0.9792425903682211
+      },
+      "00177.png": {
+        "contrast_aligned_fine_luma_mae": 0.016840342432260513,
+        "low_luma_mae": 0.10047006607055664,
+        "luminance_gain": 1.1031376625772678
+      },
+      "00185.png": {
+        "contrast_aligned_fine_luma_mae": 0.013550352305173874,
+        "low_luma_mae": 0.06369531154632568,
+        "luminance_gain": 0.9803880804788473
+      },
+      "00193.png": {
+        "contrast_aligned_fine_luma_mae": 0.017589528113603592,
+        "low_luma_mae": 0.07442488521337509,
+        "luminance_gain": 0.9680883009813888
+      },
+      "00201.png": {
+        "contrast_aligned_fine_luma_mae": 0.014953980222344398,
+        "low_luma_mae": 0.11628522723913193,
+        "luminance_gain": 0.9625536179483744
+      },
+      "00209.png": {
+        "contrast_aligned_fine_luma_mae": 0.017482735216617584,
+        "low_luma_mae": 0.06688855588436127,
+        "luminance_gain": 1.0240018960980022
+      },
+      "00217.png": {
+        "contrast_aligned_fine_luma_mae": 0.016358887776732445,
+        "low_luma_mae": 0.09696657955646515,
+        "luminance_gain": 0.9315112813287293
+      },
+      "00225.png": {
+        "contrast_aligned_fine_luma_mae": 0.019484374672174454,
+        "low_luma_mae": 0.06947692483663559,
+        "luminance_gain": 0.9625222509882959
+      },
+      "00233.png": {
+        "contrast_aligned_fine_luma_mae": 0.01338486559689045,
+        "low_luma_mae": 0.0776352658867836,
+        "luminance_gain": 0.8592037558307464
+      },
+      "00241.png": {
+        "contrast_aligned_fine_luma_mae": 0.02151687815785408,
+        "low_luma_mae": 0.05890856310725212,
+        "luminance_gain": 0.9859646740874131
+      },
+      "00249.png": {
+        "contrast_aligned_fine_luma_mae": 0.02388155646622181,
+        "low_luma_mae": 0.07139180600643158,
+        "luminance_gain": 1.0903438359972908
+      },
+      "00257.png": {
+        "contrast_aligned_fine_luma_mae": 0.011914909817278385,
+        "low_luma_mae": 0.08112121373414993,
+        "luminance_gain": 0.8597011507227924
+      },
+      "00265.png": {
+        "contrast_aligned_fine_luma_mae": 0.01561577245593071,
+        "low_luma_mae": 0.058803852647542953,
+        "luminance_gain": 0.9511965033093452
+      },
+      "00273.png": {
+        "contrast_aligned_fine_luma_mae": 0.02283024974167347,
+        "low_luma_mae": 0.062444452196359634,
+        "luminance_gain": 0.9966695198398484
+      },
+      "00281.png": {
+        "contrast_aligned_fine_luma_mae": 0.01723518595099449,
+        "low_luma_mae": 0.08124557882547379,
+        "luminance_gain": 1.170019256686394
+      },
+      "00289.png": {
+        "contrast_aligned_fine_luma_mae": 0.02324748784303665,
+        "low_luma_mae": 0.08670392632484436,
+        "luminance_gain": 0.816326838341707
+      },
+      "00297.png": {
+        "contrast_aligned_fine_luma_mae": 0.018442096188664436,
+        "low_luma_mae": 0.059932488948106766,
+        "luminance_gain": 1.0679699414220267
+      }
+    },
+    "aggregate": {
+      "contrast_aligned_fine_luma_mae": 0.016849665751529706,
+      "low_luma_mae": 0.07573116993581927,
+      "luminance_gain": 0.9943917701031406
+    }
+  },
+  "C": {
+    "per_camera": {
+      "00001.png": {
+        "contrast_aligned_fine_luma_mae": 0.01123544666916132,
+        "low_luma_mae": 0.07089155912399292,
+        "luminance_gain": 0.9867928870231641
+      },
+      "00009.png": {
+        "contrast_aligned_fine_luma_mae": 0.018675146624445915,
+        "low_luma_mae": 0.05606677383184433,
+        "luminance_gain": 1.0163634297325361
+      },
+      "00017.png": {
+        "contrast_aligned_fine_luma_mae": 0.018030276522040367,
+        "low_luma_mae": 0.04817381501197815,
+        "luminance_gain": 0.981710279601706
+      },
+      "00025.png": {
+        "contrast_aligned_fine_luma_mae": 0.016957689076662064,
+        "low_luma_mae": 0.0603613518178463,
+        "luminance_gain": 0.9464699117555495
+      },
+      "00033.png": {
+        "contrast_aligned_fine_luma_mae": 0.014737484976649284,
+        "low_luma_mae": 0.056472841650247574,
+        "luminance_gain": 0.9144048082608734
+      },
+      "00041.png": {
+        "contrast_aligned_fine_luma_mae": 0.0175868421792984,
+        "low_luma_mae": 0.05862084776163101,
+        "luminance_gain": 0.9982630919244411
+      },
+      "00049.png": {
+        "contrast_aligned_fine_luma_mae": 0.013555018231272697,
+        "low_luma_mae": 0.10183269530534744,
+        "luminance_gain": 0.8951621787464964
+      },
+      "00057.png": {
+        "contrast_aligned_fine_luma_mae": 0.015212644822895527,
+        "low_luma_mae": 0.08339928835630417,
+        "luminance_gain": 0.9251368371745226
+      },
+      "00065.png": {
+        "contrast_aligned_fine_luma_mae": 0.014342015609145164,
+        "low_luma_mae": 0.08753652125597,
+        "luminance_gain": 1.0238197127414388
+      },
+      "00073.png": {
+        "contrast_aligned_fine_luma_mae": 0.02149728126823902,
+        "low_luma_mae": 0.10751987248659134,
+        "luminance_gain": 1.0940387194239167
+      },
+      "00081.png": {
+        "contrast_aligned_fine_luma_mae": 0.013595454394817352,
+        "low_luma_mae": 0.15494023263454437,
+        "luminance_gain": 1.1173402773273544
+      },
+      "00089.png": {
+        "contrast_aligned_fine_luma_mae": 0.010766331106424332,
+        "low_luma_mae": 0.06062866747379303,
+        "luminance_gain": 1.081925579367303
+      },
+      "00105.png": {
+        "contrast_aligned_fine_luma_mae": 0.01882108300924301,
+        "low_luma_mae": 0.07507602870464325,
+        "luminance_gain": 0.9631072626360063
+      },
+      "00113.png": {
+        "contrast_aligned_fine_luma_mae": 0.017731012776494026,
+        "low_luma_mae": 0.06149423494935036,
+        "luminance_gain": 0.9789366280735563
+      },
+      "00121.png": {
+        "contrast_aligned_fine_luma_mae": 0.01954372227191925,
+        "low_luma_mae": 0.05940982326865196,
+        "luminance_gain": 0.976713480399193
+      },
+      "00129.png": {
+        "contrast_aligned_fine_luma_mae": 0.012834294699132442,
+        "low_luma_mae": 0.06558600068092346,
+        "luminance_gain": 0.9332511209280445
+      },
+      "00137.png": {
+        "contrast_aligned_fine_luma_mae": 0.0179999228566885,
+        "low_luma_mae": 0.05879299342632294,
+        "luminance_gain": 1.0009966433233546
+      },
+      "00145.png": {
+        "contrast_aligned_fine_luma_mae": 0.017937712371349335,
+        "low_luma_mae": 0.06453043967485428,
+        "luminance_gain": 0.9784070305767277
+      },
+      "00153.png": {
+        "contrast_aligned_fine_luma_mae": 0.015195216052234173,
+        "low_luma_mae": 0.08495185524225235,
+        "luminance_gain": 1.1185763702866232
+      },
+      "00161.png": {
+        "contrast_aligned_fine_luma_mae": 0.016736725345253944,
+        "low_luma_mae": 0.07546094059944153,
+        "luminance_gain": 1.0400066907041547
+      },
+      "00169.png": {
+        "contrast_aligned_fine_luma_mae": 0.01630154810845852,
+        "low_luma_mae": 0.0659356564283371,
+        "luminance_gain": 0.9543075037889786
+      },
+      "00177.png": {
+        "contrast_aligned_fine_luma_mae": 0.016957297921180725,
+        "low_luma_mae": 0.09353894740343094,
+        "luminance_gain": 1.09839516995129
+      },
+      "00185.png": {
+        "contrast_aligned_fine_luma_mae": 0.013654433190822601,
+        "low_luma_mae": 0.0648263543844223,
+        "luminance_gain": 0.9602448309046002
+      },
+      "00193.png": {
+        "contrast_aligned_fine_luma_mae": 0.017796607688069344,
+        "low_luma_mae": 0.0736171305179596,
+        "luminance_gain": 0.967578295565335
+      },
+      "00201.png": {
+        "contrast_aligned_fine_luma_mae": 0.015104783698916435,
+        "low_luma_mae": 0.10350564122200012,
+        "luminance_gain": 1.0019637940101502
+      },
+      "00209.png": {
+        "contrast_aligned_fine_luma_mae": 0.017636848613619804,
+        "low_luma_mae": 0.06522610783576965,
+        "luminance_gain": 1.0262955875853905
+      },
+      "00217.png": {
+        "contrast_aligned_fine_luma_mae": 0.016390059143304825,
+        "low_luma_mae": 0.09652122110128403,
+        "luminance_gain": 0.9141450147586505
+      },
+      "00225.png": {
+        "contrast_aligned_fine_luma_mae": 0.01960587501525879,
+        "low_luma_mae": 0.07518725097179413,
+        "luminance_gain": 0.956952194980003
+      },
+      "00233.png": {
+        "contrast_aligned_fine_luma_mae": 0.013400491327047348,
+        "low_luma_mae": 0.09318499267101288,
+        "luminance_gain": 0.8097372463890664
+      },
+      "00241.png": {
+        "contrast_aligned_fine_luma_mae": 0.021425500512123108,
+        "low_luma_mae": 0.05407802388072014,
+        "luminance_gain": 1.0292084156435923
+      },
+      "00249.png": {
+        "contrast_aligned_fine_luma_mae": 0.02381438948214054,
+        "low_luma_mae": 0.0785488486289978,
+        "luminance_gain": 1.178331325684223
+      },
+      "00257.png": {
+        "contrast_aligned_fine_luma_mae": 0.011877712793648243,
+        "low_luma_mae": 0.08240131288766861,
+        "luminance_gain": 0.857496762116154
+      },
+      "00265.png": {
+        "contrast_aligned_fine_luma_mae": 0.01563910022377968,
+        "low_luma_mae": 0.053938642144203186,
+        "luminance_gain": 0.9714894783154139
+      },
+      "00273.png": {
+        "contrast_aligned_fine_luma_mae": 0.022766485810279846,
+        "low_luma_mae": 0.06282863765954971,
+        "luminance_gain": 1.0289963314560666
+      },
+      "00281.png": {
+        "contrast_aligned_fine_luma_mae": 0.01739862933754921,
+        "low_luma_mae": 0.06535226106643677,
+        "luminance_gain": 1.0731387222763882
+      },
+      "00289.png": {
+        "contrast_aligned_fine_luma_mae": 0.02303709276020527,
+        "low_luma_mae": 0.07620913535356522,
+        "luminance_gain": 0.8812832647317651
+      },
+      "00297.png": {
+        "contrast_aligned_fine_luma_mae": 0.018473602831363678,
+        "low_luma_mae": 0.07068336755037308,
+        "luminance_gain": 1.206809912921813
+      }
+    },
+    "aggregate": {
+      "contrast_aligned_fine_luma_mae": 0.016872210251922544,
+      "low_luma_mae": 0.07479271121524475,
+      "luminance_gain": 0.9969674808401578
+    }
+  }
+}

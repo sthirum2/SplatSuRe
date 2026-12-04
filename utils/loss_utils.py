@@ -47,15 +47,26 @@ def gaussian(window_size, sigma):
     gauss = torch.Tensor([exp(-(x - window_size // 2) ** 2 / float(2 * sigma ** 2)) for x in range(window_size)])
     return gauss / gauss.sum()
 
-def create_window(window_size, channel):
-    _1D_window = gaussian(window_size, 1.5).unsqueeze(1)
+def create_window(window_size, channel, sigma=1.5):
+    _1D_window = gaussian(window_size, sigma).unsqueeze(1)
     _2D_window = _1D_window.mm(_1D_window.t()).float().unsqueeze(0).unsqueeze(0)
     window = Variable(_2D_window.expand(channel, 1, window_size, window_size).contiguous())
     return window
 
-def weighted_ssim(img1, img2, weight_map, window_size=11, size_average=True):
+def normalized_weighted_mean(values, weight_map, eps=1e-8):
+    return (values * weight_map).sum() / (weight_map.sum() + eps)
+
+def weighted_ssim(
+    img1,
+    img2,
+    weight_map,
+    window_size=11,
+    size_average=True,
+    normalize_weights=False,
+    window_sigma=1.5,
+):
     channel = img1.size(-3)
-    window = create_window(window_size, channel)
+    window = create_window(window_size, channel, window_sigma)
 
     if img1.is_cuda:
         window = window.cuda(img1.get_device())
@@ -77,6 +88,9 @@ def weighted_ssim(img1, img2, weight_map, window_size=11, size_average=True):
 
     ssim_map = ((2 * mu1_mu2 + C1) * (2 * sigma12 + C2)) / ((mu1_sq + mu2_sq + C1) * (sigma1_sq + sigma2_sq + C2))
 
+    if normalize_weights:
+        return normalized_weighted_mean(ssim_map.mean(dim=-3), weight_map)
+
     weight_map = weight_map.unsqueeze(0).repeat(3, 1, 1)
 
     if size_average:
@@ -84,9 +98,9 @@ def weighted_ssim(img1, img2, weight_map, window_size=11, size_average=True):
     else:
         return (ssim_map*weight_map).mean(1).mean(1).mean(1)
 
-def ssim(img1, img2, window_size=11, size_average=True):
+def ssim(img1, img2, window_size=11, size_average=True, window_sigma=1.5):
     channel = img1.size(-3)
-    window = create_window(window_size, channel)
+    window = create_window(window_size, channel, window_sigma)
 
     if img1.is_cuda:
         window = window.cuda(img1.get_device())

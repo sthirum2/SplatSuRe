@@ -1,0 +1,7 @@
+{
+  "DE_may_diverge_stage3": true,
+  "DE_stage2_equal": true,
+  "complementary_L1_and_SSIM_verified": true,
+  "interpolation": "historical nearest-floor direct to current original map grid and then loss grids",
+  "weight_norm": "mean over all pixels and channels, no weight-sum division"
+}

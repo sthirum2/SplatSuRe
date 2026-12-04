@@ -1,0 +1,70 @@
+{
+  "alternative": "D",
+  "views": [
+    {
+      "camera": "00193.png",
+      "role": "detail_improvement",
+      "criterion": "Largest Sobel reduction",
+      "comparison": "D",
+      "crop": [
+        340,
+        40,
+        640,
+        296
+      ],
+      "path": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/visuals/detail_improvement_00193"
+    },
+    {
+      "camera": "00081.png",
+      "role": "typical",
+      "criterion": "Median Sobel change",
+      "comparison": "D",
+      "crop": [
+        830,
+        300,
+        1130,
+        556
+      ],
+      "path": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/visuals/typical_00081"
+    },
+    {
+      "camera": "00289.png",
+      "role": "regression",
+      "criterion": "Sobel regression",
+      "comparison": "D",
+      "crop": [
+        340,
+        40,
+        640,
+        296
+      ],
+      "path": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/visuals/regression_00289"
+    },
+    {
+      "camera": "00009.png",
+      "role": "E_regression",
+      "criterion": "E \u00b7 Sobel regression",
+      "comparison": "E",
+      "crop": [
+        340,
+        40,
+        640,
+        296
+      ],
+      "path": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/visuals/E_regression_00009"
+    },
+    {
+      "camera": "00273.png",
+      "role": "stained_glass",
+      "criterion": "Stained-glass crossbars",
+      "comparison": "D",
+      "crop": [
+        355,
+        80,
+        915,
+        360
+      ],
+      "path": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/visuals/stained_glass_00273"
+    }
+  ]
+}

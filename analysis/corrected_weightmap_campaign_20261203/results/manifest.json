@@ -1,0 +1,956 @@
+{
+  "preflight": {
+    "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/preflight.json",
+    "sha256": "72d299f6a7cd67edf3a1452d102a864f2d5881e5763b3304b8fa14199a078399"
+  },
+  "sources": [
+    {
+      "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/campaign.py",
+      "sha256": "25289b848bcf9bd006f2603cda17ac2bd7ffbb73d2ef9522f9f3fe9fba62762f"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/run.sh",
+      "sha256": "e21c2683f922cbced06410659ed5595f4f1131beb5b68326a7a68701e6c684c3"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/evaluate.py",
+      "sha256": "ae063e8d1a4ddb21f7c453de13d43c92d775432509f7eed973faf82d0f68da93"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/present.py",
+      "sha256": "73a37e3a170c5e25656805192bb336df3a3b66be374af8df2fd16f930c0ad520"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/archived_maps.py",
+      "sha256": "e360edd3ed5105e3d46b0e58c6ba1b82a38a12d20810136f0802444c7cafdbb1"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/detail.py",
+      "sha256": "029e2cf402c12042623b163291bdc88d826a0132e1ef4755f58bf2814eecc782"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/src/metrics.py",
+      "sha256": "fc1ba022f12980706b2170f913025bd1ecccf4f5c9e14135a89bedc6eed40da4"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/src/render.py",
+      "sha256": "ce0eb8157b50cc72e9928771e7a726cb43ffadd08159c5f81ea999e270c3655f"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/src/train_lr.py",
+      "sha256": "5edcac99306e0cc394b0b1f544051fe6b2d18c7a6d36cbe6f28b2aa851c9f502"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/src/weight_maps.py",
+      "sha256": "765c7f763fba4d4e18505e7ca18e6300c4f1d2bbf6546da332ffbf44f717f3fe"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/experiments/dual_weight_v1/losses.py",
+      "sha256": "2d422fb9d8fed5882ba87e26f2186e26c617d09cba11b0d49d2024e44278d9c8"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/downstream.py",
+      "sha256": "b30ec0c8e28ceaecb3d8f57c6c3859ce22aeee30848539ad77bef23ccac4f059"
+    },
+    {
+      "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/chain.py",
+      "sha256": "d522ecc6c4f7888c2fc6b95ce8e25441e60316e765ef7af7535b931aeec6458d"
+    }
+  ],
+  "stages": {
+    "1": {
+      "shared": {
+        "reused": true,
+        "gt": "/home/guest-user/SplatSuRe/analysis/museum_padding_full_validation_20261201/stage1_heldout_245x136/reference",
+        "renders": "/home/guest-user/SplatSuRe/analysis/museum_padding_full_validation_20261201/stage1_heldout_245x136/C/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 638484,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage1/model/chkpnt30000.pth",
+          "sha256": "9012621c3245122e91f641b9e49dd8fc3a14f6cb34adb7e5aafa3523cccef3fd"
+        },
+        "wall_seconds": {
+          "render": 16.398455982998712,
+          "training": 408.8846349189989
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage1",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage1/checkpoint.json",
+            "sha256": "f0c394a8350b80c2de0cd6a40e03c788f923716430bedbc619049e4f2dfc234a"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage1/training.command.json",
+            "sha256": "c9e7f5875744af0614a34a0303d83a8a659bb4509d9eb1068468d9a251722b2c"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage1/render.command.json",
+            "sha256": "d8dd191ce756167253ef8e8dbd27e4ac0e88ae3cedc095759fa39a904fd97649"
+          }
+        }
+      }
+    },
+    "2": {
+      "B": {
+        "reused": true,
+        "gt": "/home/guest-user/SplatSuRe/analysis/museum_padding_full_validation_20261201/stage2_heldout_490x273/reference",
+        "renders": "/home/guest-user/SplatSuRe/analysis/museum_padding_full_validation_20261201/stage2_heldout_490x273/C/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 663428,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/model/chkpnt30000.pth",
+          "sha256": "26e8fe4985839a7cf52008d8f98b7778ffaa752e3e5d67a16e6179ba09aea7dc"
+        },
+        "wall_seconds": {
+          "render": 31.03373405401362,
+          "proxy_training": 871.8463696769904,
+          "proxy_maps": 39.24968296699808
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/checkpoint.json",
+            "sha256": "b1212b7eb5d93a116341725ada709abe3f46c8781acbbb96b49d343d635ae11a"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/protocol.json",
+            "sha256": "3de6bae65fb5084faf1b1248565ed92a4059a03afdbbb355d5b889b196ba8cc5"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/target_manifest.json",
+            "sha256": "053ca1dcb971f54e083c707cb11dddfcadbba69a82f170b74b97d4e92bc5af43"
+          },
+          "paired_runner.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/paired_runner.py",
+            "sha256": "06b2a17abb6e63b65ca4633099198b97ac20676db129fb24330f6e556ec991a1"
+          },
+          "generation.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/generation.command.json",
+            "sha256": "d7a41eb36c16c073ccacc81615783b4385cda0c347f5d6a43c28e3eb5b367f72"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/proxy_maps.json",
+            "sha256": "89ffb99ebbefb2558dc0e30d885e10635b5300d2d20a6e2998419729e33845b4"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/trainer.snapshot.py",
+            "sha256": "195bdd4652d5c30fbedef675a68709d186806d5ee8a151c7b3781353ba88897f"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/render.command.json",
+            "sha256": "b3707f8cdcb742a997d9e303db0f0b568bdb0af5277d6018a390f3f718f9df53"
+          },
+          "StableSR_source": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/paired_runner.py",
+            "sha256": "06b2a17abb6e63b65ca4633099198b97ac20676db129fb24330f6e556ec991a1"
+          }
+        }
+      },
+      "A": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage2_A_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage2_A_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 641473,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage2/model/chkpnt30000.pth",
+          "sha256": "aa0b75a75f40537df8ebb8c12fe9398a511ce390e93bb73a6f2412f01e3f2835"
+        },
+        "wall_seconds": {
+          "render": 33.58806464297231,
+          "training": 479.67855504801264
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage2",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage2/checkpoint.json",
+            "sha256": "c45d88438b340fc8c8d9148d02468e774f61045ca6788dfd85658f95bb4f816e"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage2/protocol.json",
+            "sha256": "9dc6202b7e09ceb97e181d77870abe2076afeb644d63973a0c92d21181e4796a"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage2/trainer.snapshot.py",
+            "sha256": "195bdd4652d5c30fbedef675a68709d186806d5ee8a151c7b3781353ba88897f"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage2/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage2/training.command.json",
+            "sha256": "84aaa2c61d101014a7993af67dc662d4ed39bb07af40a92a3b939c949d8c8fa0"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage2/render.command.json",
+            "sha256": "8b0c82213f04bcb9c2faeada321add395eee0465653e1096130b3908b1989952"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage2/weight_stats.json",
+            "sha256": "ebf36ad845eb2a079c6dd1ee6669ce3af27637fdadc61832120b3edb36ad838f"
+          },
+          "shared_corrected_early_inputs": {
+            "target_manifest.json": {
+              "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/target_manifest.json",
+              "sha256": "053ca1dcb971f54e083c707cb11dddfcadbba69a82f170b74b97d4e92bc5af43"
+            },
+            "proxy_maps.json": {
+              "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/proxy_maps.json",
+              "sha256": "89ffb99ebbefb2558dc0e30d885e10635b5300d2d20a6e2998419729e33845b4"
+            },
+            "paired_runner.py": {
+              "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/paired_runner.py",
+              "sha256": "06b2a17abb6e63b65ca4633099198b97ac20676db129fb24330f6e556ec991a1"
+            }
+          }
+        }
+      },
+      "DE": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage2_DE_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage2_DE_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 754224,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/DE_stage2/model/chkpnt30000.pth",
+          "sha256": "8c27c18b6e8544681798d4e8f3e04d617fbac86ad4200615f85467c2ffe42529"
+        },
+        "wall_seconds": {
+          "render": 34.24589732300956,
+          "training": 531.1260721209692
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/DE_stage2",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/DE_stage2/checkpoint.json",
+            "sha256": "237ae683a5664e303c611e02aa48d768ca27e99624f7f76dfad313caa1b55070"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/DE_stage2/protocol.json",
+            "sha256": "f10489568c6fa04c0983ac909031784422f9d56e666f199960e1448d41b1d435"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/DE_stage2/trainer.snapshot.py",
+            "sha256": "195bdd4652d5c30fbedef675a68709d186806d5ee8a151c7b3781353ba88897f"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/DE_stage2/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/DE_stage2/training.command.json",
+            "sha256": "fa8e8500b914d5db7df1f934359024acd6f0f3cc0b67e2eb9a9967a2e30fac81"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/DE_stage2/render.command.json",
+            "sha256": "85d2fb4080d9e76d95d6e5192e6ff524582e3a7304d5cabc3be785feb33fb296"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/DE_stage2/weight_stats.json",
+            "sha256": "0a5d57ac7f094bca765ceec15826848aa758411e8ab29f8451c604c7067da34f"
+          },
+          "shared_corrected_early_inputs": {
+            "target_manifest.json": {
+              "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/target_manifest.json",
+              "sha256": "053ca1dcb971f54e083c707cb11dddfcadbba69a82f170b74b97d4e92bc5af43"
+            },
+            "proxy_maps.json": {
+              "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/proxy_maps.json",
+              "sha256": "89ffb99ebbefb2558dc0e30d885e10635b5300d2d20a6e2998419729e33845b4"
+            },
+            "paired_runner.py": {
+              "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/paired_runner.py",
+              "sha256": "06b2a17abb6e63b65ca4633099198b97ac20676db129fb24330f6e556ec991a1"
+            }
+          }
+        }
+      },
+      "C": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage2_C_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage2_C_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 484410,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage2/model/chkpnt30000.pth",
+          "sha256": "2e60269ff9540edf9fda9be375484de53dee91c0ab3af4ef5e2d0d69edea6515"
+        },
+        "wall_seconds": {
+          "render": 32.96455288300058,
+          "training": 399.6096560410224
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage2",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage2/checkpoint.json",
+            "sha256": "94d694b546c0999580cb794d5079dcc10dba4411c69f56d1dbf233b91ee77373"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage2/protocol.json",
+            "sha256": "711b6319037ab0f91d63813982689e8acc1613fdd342465e1728c35d5b0222fb"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage2/trainer.snapshot.py",
+            "sha256": "195bdd4652d5c30fbedef675a68709d186806d5ee8a151c7b3781353ba88897f"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage2/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage2/training.command.json",
+            "sha256": "625a488ca597b38ed259940a5e7dfd00f95d4f1a4c9b2b98582e6fdcc45d114b"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage2/render.command.json",
+            "sha256": "b33c35af3f542010df5d168c90637ed6e92a961d2429a02c11397cd55d72493a"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage2/weight_stats.json",
+            "sha256": "b227ccf50515c2532806ff79c2b4fec915522c61622c2d36d36665370f202ccc"
+          },
+          "shared_corrected_early_inputs": {
+            "target_manifest.json": {
+              "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/target_manifest.json",
+              "sha256": "053ca1dcb971f54e083c707cb11dddfcadbba69a82f170b74b97d4e92bc5af43"
+            },
+            "proxy_maps.json": {
+              "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/proxy_maps.json",
+              "sha256": "89ffb99ebbefb2558dc0e30d885e10635b5300d2d20a6e2998419729e33845b4"
+            },
+            "paired_runner.py": {
+              "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_full_validation_20261201/C_stage2/paired_runner.py",
+              "sha256": "06b2a17abb6e63b65ca4633099198b97ac20676db129fb24330f6e556ec991a1"
+            }
+          }
+        }
+      },
+      "D": {
+        "alias": "DE"
+      },
+      "E": {
+        "alias": "DE"
+      }
+    },
+    "3": {
+      "B": {
+        "reused": true,
+        "gt": "/home/guest-user/SplatSuRe/analysis/museum_padding_end_to_end_20261202/stage3_heldout_980x546/reference",
+        "renders": "/home/guest-user/SplatSuRe/analysis/museum_padding_end_to_end_20261202/stage3_heldout_980x546/C/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 727744,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3/model/chkpnt30000.pth",
+          "sha256": "a214f1a3dd0e152719378caecbf03d87ae578c00954819ffba3ef93f630e921e"
+        },
+        "wall_seconds": {
+          "render": 106.26953991199844,
+          "proxy_training": 1210.53811497899,
+          "training": 800.8751867410028,
+          "proxy_maps": 56.2727571479918,
+          "StableSR": 288.5566329070134
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3/checkpoint.json",
+            "sha256": "25b91a7185d8a477756c0cdb57751c0ce9d5a8d54bbf636b75e86e02ca59ca68"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3/protocol.json",
+            "sha256": "e38606c219d69609b6cbd98504f7d417dd327763077b3a02e227123ce2c91e0b"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3/target_manifest.json",
+            "sha256": "a60cb926c12d132db44511380d1a751dfc904f30eae395b8799c0a3e7ce54b37"
+          },
+          "generation.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3/generation.command.json",
+            "sha256": "947863ed4d69bcdd2cdcb9ed9364fed769f5edc6e4f8e2885ee370c161d14e99"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3/proxy_maps.json",
+            "sha256": "3a4527e8b67d0543b01846197b2c23c79f5eed3c1a25ad5fd91c8ede41b2553f"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3/trainer.snapshot.py",
+            "sha256": "90d5f074ae2d63ccf28c8a3fa6cf37947c83dc05b56415c2a3e4a472e104368a"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3/training.command.json",
+            "sha256": "76bd734999f6bed77ac7e2b0c1cf8c47250f95b7f43e988158e62d7e21155d1c"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage3/render.command.json",
+            "sha256": "0f916ee1b8559a7443055183ab64262e69a43f8e122d88eae617d7ae933fe717"
+          }
+        }
+      },
+      "A": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage3_A_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage3_A_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 718949,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/model/chkpnt30000.pth",
+          "sha256": "9cd884e9e7d61809763ceade1806f8c80cb99cc270f08f9a615e6059f7095875"
+        },
+        "wall_seconds": {
+          "render": 105.94398888299474,
+          "proxy_training": 1199.4631174899987,
+          "training": 796.2393244800041,
+          "proxy_maps": 55.80624835297931,
+          "StableSR": 288.54554407601245
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/checkpoint.json",
+            "sha256": "cce42c70401fa26bda997603ce5debf51bcee3322f909af23d6cf0720f1da032"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/protocol.json",
+            "sha256": "ab9f113136ec7408c74e91ba6d27a1e503af17c09adf2f185c1236e8e527a071"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/target_manifest.json",
+            "sha256": "00624d07d2fe35012bee4534a68217c37a862f40c2b52d6d301283207903c327"
+          },
+          "generation.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/generation.command.json",
+            "sha256": "4a802901cb31d86053c0f961588c50388d5a172f491505c485ba369dd4e82579"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/proxy_maps.json",
+            "sha256": "c16e3cf02d7487e7740e492213c1c6214867174aa25b4ccc8f30032b01868dd8"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/trainer.snapshot.py",
+            "sha256": "90d5f074ae2d63ccf28c8a3fa6cf37947c83dc05b56415c2a3e4a472e104368a"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/training.command.json",
+            "sha256": "32e28bbc8ec98bafe8d4da7fcbecee1f9a63ef2966247af177f8482f45641aec"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/render.command.json",
+            "sha256": "ee42ed1266dc61f779ff46b294c63a628ce3983c1f53f7c0ce878b970c58aeaf"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage3/weight_stats.json",
+            "sha256": "d3fa868025cd3f643b4d824a561e5056fec7ec2888927c05776121fdcb6cd115"
+          }
+        }
+      },
+      "C": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage3_C_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage3_C_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 562140,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/model/chkpnt30000.pth",
+          "sha256": "be15c5ace0419ea0f264c3803269480db928232ed31f0b079a3ed3485f0f93dc"
+        },
+        "wall_seconds": {
+          "render": 104.71498417796101,
+          "proxy_training": 1216.107561178971,
+          "training": 669.244718032016,
+          "proxy_maps": 56.86627663997933,
+          "StableSR": 288.99590301304124
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/checkpoint.json",
+            "sha256": "dfc16bb38c48f0b0214e7997f34b0bf5dc8ab32e2a8f64f2606f5449bc28546c"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/protocol.json",
+            "sha256": "e62041662bdff2a4fd0d45c8f590e70a3ab74127825a1040c666e7829f62264f"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/target_manifest.json",
+            "sha256": "ae2988cc8c9102aeb3e7e4ea4ace5b7be847c2a304f523d10394672bcbd77f1e"
+          },
+          "generation.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/generation.command.json",
+            "sha256": "1069dc523ad403d686023d1c922f557932a7ffc85123ae9cf3d2bbb47165e96f"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/proxy_maps.json",
+            "sha256": "fc84901bb8705f569051656421e2ca5d927f0314656489291b4e658abb8002f6"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/trainer.snapshot.py",
+            "sha256": "90d5f074ae2d63ccf28c8a3fa6cf37947c83dc05b56415c2a3e4a472e104368a"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/training.command.json",
+            "sha256": "0a7b707d4af24b073adc56aadc04c91afaa31954d716c6865b722e92cf67541e"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/render.command.json",
+            "sha256": "a7323e92b34c7f827e50b040dcc84e79d4ff27c1b396b0ea56e1ab6583c6097c"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage3/weight_stats.json",
+            "sha256": "ee1af756bc24721fc8ffaa2358346ebbb007f3a84891abd668fe4b838f20ecc5"
+          }
+        }
+      },
+      "D": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage3_D_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage3_D_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 842921,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/model/chkpnt30000.pth",
+          "sha256": "7e9d2b8f8472036fbe8db0253e86065212d4bb7b6037439e5df17b554725cb08"
+        },
+        "wall_seconds": {
+          "render": 106.59228004596662,
+          "proxy_training": 1237.474936026032,
+          "training": 851.7031505359919,
+          "proxy_maps": 57.92321212805109,
+          "StableSR": 289.5466847940115
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/checkpoint.json",
+            "sha256": "0b2ff73fb1abb2fd6a45b46dd7f6ed5cd738c7a23477d8355473f45a06a9fb74"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/protocol.json",
+            "sha256": "6aa2f43eedf51596f7de6adc7c78cd2bc833c804c8928295ba59fa0b4f1ab4a6"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/target_manifest.json",
+            "sha256": "2a606394f7e84133fc731d4ddcecd4db22ed0d7a799d32f6dec69e877c0bcd27"
+          },
+          "generation.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/generation.command.json",
+            "sha256": "e1407a2083aa7649f2c0f8fc201e746c8498e87858d7cffc9bf5516ed7c70ca2"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/proxy_maps.json",
+            "sha256": "1e3252852a18bcf0762984ef749aee611e28c623ee0ff08c63421ea7b02179de"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/trainer.snapshot.py",
+            "sha256": "90d5f074ae2d63ccf28c8a3fa6cf37947c83dc05b56415c2a3e4a472e104368a"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/training.command.json",
+            "sha256": "c8e234a54a299f9b1d7c00a791df108d6e66397deb307eb4f67fc02225f8cae4"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/render.command.json",
+            "sha256": "df9b7c4d66809b12f219514620dc0889187b2e609346362ff3f6ef976a05d105"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage3/weight_stats.json",
+            "sha256": "06ef3f428f73f8d2db866ef8c62e466539266677ad1eaef68faa6a392bb5b714"
+          }
+        }
+      },
+      "E": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage3_E_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage3_E_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 926213,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3/model/chkpnt30000.pth",
+          "sha256": "d3a99df82d4a54fe9bd3f1553c207e1dd704887d9d28a8b897139d6c25521c74"
+        },
+        "wall_seconds": {
+          "render": 106.87486015696777,
+          "training": 892.7058365510311,
+          "StableSR": 289.5466847940115
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3/checkpoint.json",
+            "sha256": "e85874a9eb4008922268ec39d153dcb75bc86362998ead448e7eec81aebd911a"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3/protocol.json",
+            "sha256": "619fec7ec9ccf63c13ca9eff20b42b7424c934442bdedf6ef0d68fcaa57d724c"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3/target_manifest.json",
+            "sha256": "2a606394f7e84133fc731d4ddcecd4db22ed0d7a799d32f6dec69e877c0bcd27"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3/proxy_maps.json",
+            "sha256": "1e3252852a18bcf0762984ef749aee611e28c623ee0ff08c63421ea7b02179de"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3/trainer.snapshot.py",
+            "sha256": "90d5f074ae2d63ccf28c8a3fa6cf37947c83dc05b56415c2a3e4a472e104368a"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3/training.command.json",
+            "sha256": "5a08e409259c98cf78834d58991c6d124c0595e31beaacb4f9d67daacdcb98fb"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3/render.command.json",
+            "sha256": "43b07668975aecd8aa545e7a0cc6db05e88b67ff932b281deaec5d70e150493f"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage3/weight_stats.json",
+            "sha256": "8db1f29cf40a6f89aa0ba0fef799e2e016af87c63c02eba2d7f6494496b2a9a8"
+          }
+        }
+      }
+    },
+    "4": {
+      "B": {
+        "reused": true,
+        "gt": "/home/guest-user/SplatSuRe/analysis/museum_padding_end_to_end_20261202/stage4_heldout_1959x1091/reference",
+        "renders": "/home/guest-user/SplatSuRe/analysis/museum_padding_end_to_end_20261202/stage4_heldout_1959x1091/C/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 783530,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4/model/chkpnt30000.pth",
+          "sha256": "e88bc368430fd7d5bf8163a38c0d6fdb68f6d7d62c6a4e08290616f058e78cf8"
+        },
+        "wall_seconds": {
+          "render": 358.9992368670064,
+          "proxy_training": 2169.822466876998,
+          "training": 2065.1670262610132,
+          "proxy_maps": 100.56556619997718,
+          "StableSR": 876.8922756020038
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4/checkpoint.json",
+            "sha256": "80ae97b98de76a8d7fe430571b075c416ff5d55dbfc16e4b0bb70578205ac1b2"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4/protocol.json",
+            "sha256": "81292a02861a24c1545f6de0d90ca6536f098f2251f22065a094b61547c288fe"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4/target_manifest.json",
+            "sha256": "7a7e8c36c1a8d6e4df2f959ab1c0f73e8ec94199484fae1c01f57903cbf330d8"
+          },
+          "generation.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4/generation.command.json",
+            "sha256": "9ffefd26a527aade911a5dd22635e63ce3b1cb10ded393329861b062d9097953"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4/proxy_maps.json",
+            "sha256": "5cec63f5d15e467b2f78ec22c41084f17422dad5d46fcd1d3e3a301bd83d2d6d"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4/trainer.snapshot.py",
+            "sha256": "90d5f074ae2d63ccf28c8a3fa6cf37947c83dc05b56415c2a3e4a472e104368a"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4/training.command.json",
+            "sha256": "1cdb3d180eac7be015f15c2940e2e6e59f10085cb40bd42e9e63f009f92966a1"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/museum_padding_end_to_end_20261202/C_stage4/render.command.json",
+            "sha256": "9742af5ab67181e1dd8c1536465215e92d194798eb2ae74a4377dead420fb03c"
+          }
+        }
+      },
+      "A": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage4_A_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage4_A_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 781737,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/model/chkpnt30000.pth",
+          "sha256": "6de9d9a94c365c9f70c343154478d34137a5baf62ce5dde118e6cdbebfd480b4"
+        },
+        "wall_seconds": {
+          "render": 359.5719968979829,
+          "proxy_training": 2178.9298518240103,
+          "training": 2058.0352314389893,
+          "proxy_maps": 99.04935317003401,
+          "StableSR": 876.9326620390057
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/checkpoint.json",
+            "sha256": "55a4b0daf58ffd18320b703b078b549946c39a4e6b943bbe1081ced1f6bfa3a2"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/protocol.json",
+            "sha256": "927ba43252957494ef21820753f2a85e5f6ed105431c4c928d8c98348a2da1fc"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/target_manifest.json",
+            "sha256": "be8f278032ec8ec0c8e4255380639405357ef89b1183e564ff14394043d3f0d9"
+          },
+          "generation.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/generation.command.json",
+            "sha256": "48e8b7596cd0fd631975f94dcb0c0bed970231ad2665ede4deb389895c9554d7"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/proxy_maps.json",
+            "sha256": "5125a566d0907a1276dc78e65b4efceff4c26c34ca90d3e7d6f42d1d295ed55d"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/trainer.snapshot.py",
+            "sha256": "90d5f074ae2d63ccf28c8a3fa6cf37947c83dc05b56415c2a3e4a472e104368a"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/training.command.json",
+            "sha256": "2e635c912e4beb2b4a605c0ae0d43d8fc888b10834b1f2cb4983af8837fb1d6f"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/render.command.json",
+            "sha256": "c0799d3ace365ea51fc03629d68ced438b503100b9fec5a16e1670110a9dcabb"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/A_stage4/weight_stats.json",
+            "sha256": "4f717544f848b691d89d5b759e7487db18ad5e48732a4b27dd612cc5125c9b78"
+          }
+        }
+      },
+      "C": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage4_C_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage4_C_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 626941,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/model/chkpnt30000.pth",
+          "sha256": "751e7bda00f84d4a5283de031eafc7653cbc56313807d3863d8a775762fd7477"
+        },
+        "wall_seconds": {
+          "render": 355.4705945029855,
+          "proxy_training": 2196.3457567089936,
+          "training": 1733.0117789139622,
+          "proxy_maps": 99.61797814699821,
+          "StableSR": 876.3727876720368
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/checkpoint.json",
+            "sha256": "f16b35cce60fcd8a5c02d0440467fc2dea802139f19019939533117bf199d125"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/protocol.json",
+            "sha256": "235d9b29851f2d214d9d7149dfbccca8fbcf9847e40b987a42c9af56e7572113"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/target_manifest.json",
+            "sha256": "1e4ce7127c289a22b4dbb3e24178a31e21b4aec847c4f1a7c3d9316744894750"
+          },
+          "generation.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/generation.command.json",
+            "sha256": "71ae661937638cc995baf6bb6cfbfb2c1bc064dc3b298f24e6721966a57dc460"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/proxy_maps.json",
+            "sha256": "cc90f277e41fe18d8782ae6d8230a0682e1b62a7a7f182a859b8fb62d370de1a"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/trainer.snapshot.py",
+            "sha256": "90d5f074ae2d63ccf28c8a3fa6cf37947c83dc05b56415c2a3e4a472e104368a"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/training.command.json",
+            "sha256": "31df927bb1922d54a9832ba19c1fbc76da963a6aa9f3bc060d69cae7235fbae1"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/render.command.json",
+            "sha256": "f9fd2190b337de81016673dde91640c2877a5e1b305910ca49ff597ab00a697a"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/C_stage4/weight_stats.json",
+            "sha256": "1fdca73f6116f002b42671d438db7e28eea825a15a8945ae12f7c6ea90841d13"
+          }
+        }
+      },
+      "D": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage4_D_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage4_D_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 929149,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/model/chkpnt30000.pth",
+          "sha256": "2fa628cbeef07283adc9801540fbfdafe2c4d6da925406a6b26a51006f1aa894"
+        },
+        "wall_seconds": {
+          "render": 357.22774948796723,
+          "proxy_training": 2224.3569363330025,
+          "training": 2140.7855167280068,
+          "proxy_maps": 101.46077358198818,
+          "StableSR": 882.7723886290332
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/checkpoint.json",
+            "sha256": "f286c8bf60f13921cd72806ad9d9548bf9823c7cecab7c53dbbfe37f97e18a10"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/protocol.json",
+            "sha256": "f71540e6eab65a71fe7a18a216b2350720f5764913365b3e11fa4bcff2291c7a"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/target_manifest.json",
+            "sha256": "fe1e9cda2e1be2892b91817aa344f4d7a41dd78d15f05d1e5b06c433561ea003"
+          },
+          "generation.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/generation.command.json",
+            "sha256": "4e00fc4d8066ab54dbd23667201aa34332c8fa01226e10c0afafdae1a7f711c4"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/proxy_maps.json",
+            "sha256": "2518dec22cd63192d2955608c6dda8791572c0845baec5a5edbbe6df099541ac"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/trainer.snapshot.py",
+            "sha256": "90d5f074ae2d63ccf28c8a3fa6cf37947c83dc05b56415c2a3e4a472e104368a"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/training.command.json",
+            "sha256": "4fa04437dc24b810eeccf26ddc1663c0c51b027680848dd239f136fa3901594a"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/render.command.json",
+            "sha256": "fb8bc33cfdbb3db36c4cd871fd7ec6435f4ee5f6dc5e1fb9cf34cf31b0374415"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/D_stage4/weight_stats.json",
+            "sha256": "c6161a6a9e03b7b5e4a66bf47966f46dc63ee803d2364f1ff02a5e401aeef379"
+          }
+        }
+      },
+      "E": {
+        "reused": false,
+        "gt": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage4_E_evaluation/scored/gt",
+        "renders": "/home/guest-user/SplatSuRe/analysis/corrected_weightmap_campaign_20261203/results/stage4_E_evaluation/scored/renders",
+        "checkpoint": {
+          "crc_ok": true,
+          "gaussians": 1085394,
+          "iteration": 30000,
+          "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/model/chkpnt30000.pth",
+          "sha256": "ed22a2d7ade32145140b7553809143a1e36974fdff55b57d326d86ed24a2067d"
+        },
+        "wall_seconds": {
+          "render": 358.105227181979,
+          "proxy_training": 2232.8479310650146,
+          "training": 2232.127050359035,
+          "proxy_maps": 101.8685030239867,
+          "StableSR": 877.8479660510202
+        },
+        "lineage_folder": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4",
+        "attestations": {
+          "checkpoint.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/checkpoint.json",
+            "sha256": "b95f6746f788e0d0428cc0f267dc00c57e7ec998a4ca28ffc8edc97cab4d0f5d"
+          },
+          "protocol.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/protocol.json",
+            "sha256": "9a0adca76dc76d2dc70b206c18c09b78a29f7ec4919d21090f24d2dd8dabc98d"
+          },
+          "target_manifest.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/target_manifest.json",
+            "sha256": "ae5fff79c5e4eb85abce2b4d32d7c59692afb517178af3f8a39e298420491fb1"
+          },
+          "generation.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/generation.command.json",
+            "sha256": "ae67cb66b4ba0b1e5db0fb4c46bc6c433e2143169f02e37bce757dd897bd410c"
+          },
+          "proxy_maps.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/proxy_maps.json",
+            "sha256": "0338f1e08afd6c80c4d82ff282f7206776fa93a87c017d56325c8419fe2d6364"
+          },
+          "trainer.snapshot.py": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/trainer.snapshot.py",
+            "sha256": "90d5f074ae2d63ccf28c8a3fa6cf37947c83dc05b56415c2a3e4a472e104368a"
+          },
+          "initialization.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/initialization.json",
+            "sha256": "fdec629e11b9c8094b74295d7d051b4d4bec268eb388a95540c7f65df0be68f9"
+          },
+          "training.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/training.command.json",
+            "sha256": "75002a02679ff11f66e68352be82d9bd642fa34dd29206f6dfbc379553428068"
+          },
+          "render.command.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/render.command.json",
+            "sha256": "9eae740114a35fbd8be259b4f251638c36a5523ef09493bc7c11da9ad55cc2ae"
+          },
+          "weight_stats.json": {
+            "path": "/home/guest-user/SplatSuRe/experiments/corrected_weightmap_campaign_20261203/E_stage4/weight_stats.json",
+            "sha256": "40b3f8c21b26516218b398bd75f7678d42013338957e40cf5a7d667ee14913ab"
+          }
+        }
+      }
+    }
+  }
+}

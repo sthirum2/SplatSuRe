@@ -1,0 +1,448 @@
+{
+  "source": "/home/guest-user/SplatSuRe/StableSR/scripts/sr_val_ddpm_text_T_vqganfin_oldcanvas_tile.py",
+  "source_sha256": "907335f10660cf9b745ff0cb08876b3937a0bb1bc555905125f25ef7ebedcbad",
+  "source_lines": {
+    "def read_image": [
+      117
+    ],
+    "im = im.resize": [
+      122
+    ],
+    "upsample_scale = max": [
+      330,
+      343
+    ],
+    "ori_h, ori_w =": [
+      356
+    ],
+    "mode='reflect'": [
+      362
+    ],
+    "if upsample_scale > opt.upscale": [
+      408
+    ],
+    "if flag_pad:": [
+      419
+    ]
+  },
+  "stages": {
+    "1": {
+      "effective_source_wh": [
+        122,
+        68
+      ],
+      "prepad_wh": [
+        918,
+        512
+      ],
+      "right_bottom_padding": [
+        10,
+        32
+      ],
+      "model_wh": [
+        928,
+        544
+      ],
+      "historical_postresize_wh": [
+        246,
+        144
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        918,
+        512
+      ],
+      "out_wh": [
+        246,
+        144
+      ],
+      "exact_2x_wh": [
+        244,
+        136
+      ],
+      "archive_files": 301,
+      "archive_hash_exceptions": [],
+      "midframe_inverse_offset_target_xy": [
+        1.339869281045756,
+        4.5
+      ],
+      "midframe_inverse_offset_source_xy": [
+        0.664488017429196,
+        2.125
+      ],
+      "measured_center_bin_target_xy": [
+        1.3453799486160278,
+        4.529577255249023
+      ],
+      "reflected_extent_right_bottom_target_px": [
+        2.650862068965523,
+        8.470588235294116
+      ],
+      "impulse_peaks": [
+        {
+          "canvas_xy": [
+            131,
+            102
+          ],
+          "peak_stock_then_corrected": [
+            [
+              34,
+              27
+            ],
+            [
+              35,
+              28
+            ]
+          ]
+        },
+        {
+          "canvas_xy": [
+            459,
+            256
+          ],
+          "peak_stock_then_corrected": [
+            [
+              121,
+              67
+            ],
+            [
+              123,
+              72
+            ]
+          ]
+        },
+        {
+          "canvas_xy": [
+            688,
+            409
+          ],
+          "peak_stock_then_corrected": [
+            [
+              182,
+              108
+            ],
+            [
+              184,
+              115
+            ]
+          ]
+        }
+      ]
+    },
+    "2": {
+      "effective_source_wh": [
+        245,
+        136
+      ],
+      "prepad_wh": [
+        922,
+        512
+      ],
+      "right_bottom_padding": [
+        6,
+        32
+      ],
+      "model_wh": [
+        928,
+        544
+      ],
+      "historical_postresize_wh": [
+        493,
+        289
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        922,
+        512
+      ],
+      "out_wh": [
+        493,
+        289
+      ],
+      "exact_2x_wh": [
+        490,
+        272
+      ],
+      "archive_files": 301,
+      "archive_hash_exceptions": [],
+      "midframe_inverse_offset_target_xy": [
+        1.604121475054256,
+        9.03125
+      ],
+      "midframe_inverse_offset_source_xy": [
+        0.797180043383961,
+        4.25
+      ],
+      "measured_center_bin_target_xy": [
+        1.604102611541748,
+        9.03125
+      ],
+      "reflected_extent_right_bottom_target_px": [
+        3.1875,
+        17.0
+      ],
+      "impulse_peaks": [
+        {
+          "canvas_xy": [
+            131,
+            102
+          ],
+          "peak_stock_then_corrected": [
+            [
+              69,
+              54
+            ],
+            [
+              70,
+              57
+            ]
+          ]
+        },
+        {
+          "canvas_xy": [
+            461,
+            256
+          ],
+          "peak_stock_then_corrected": [
+            [
+              245,
+              136
+            ],
+            [
+              246,
+              144
+            ]
+          ]
+        },
+        {
+          "canvas_xy": [
+            691,
+            409
+          ],
+          "peak_stock_then_corrected": [
+            [
+              367,
+              217
+            ],
+            [
+              369,
+              231
+            ]
+          ]
+        }
+      ]
+    },
+    "3": {
+      "effective_source_wh": [
+        490,
+        273
+      ],
+      "prepad_wh": [
+        980,
+        546
+      ],
+      "right_bottom_padding": [
+        12,
+        30
+      ],
+      "model_wh": [
+        992,
+        576
+      ],
+      "historical_postresize_wh": [
+        992,
+        576
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        980,
+        546
+      ],
+      "out_wh": [
+        980,
+        546
+      ],
+      "exact_2x_wh": [
+        980,
+        546
+      ],
+      "archive_files": 301,
+      "archive_hash_exceptions": [
+        "00283.jpg"
+      ],
+      "midframe_inverse_offset_target_xy": [
+        0.0,
+        0.0
+      ],
+      "midframe_inverse_offset_source_xy": [
+        0.0,
+        0.0
+      ],
+      "measured_center_bin_target_xy": [
+        0.0,
+        0.0
+      ],
+      "reflected_extent_right_bottom_target_px": [
+        0,
+        0
+      ],
+      "impulse_peaks": [
+        {
+          "canvas_xy": [
+            140,
+            109
+          ],
+          "peak_stock_then_corrected": [
+            [
+              138,
+              107
+            ],
+            [
+              138,
+              107
+            ]
+          ]
+        },
+        {
+          "canvas_xy": [
+            490,
+            273
+          ],
+          "peak_stock_then_corrected": [
+            [
+              488,
+              271
+            ],
+            [
+              488,
+              271
+            ]
+          ]
+        },
+        {
+          "canvas_xy": [
+            735,
+            436
+          ],
+          "peak_stock_then_corrected": [
+            [
+              733,
+              434
+            ],
+            [
+              733,
+              434
+            ]
+          ]
+        }
+      ]
+    },
+    "4": {
+      "effective_source_wh": [
+        980,
+        546
+      ],
+      "prepad_wh": [
+        1960,
+        1092
+      ],
+      "right_bottom_padding": [
+        24,
+        28
+      ],
+      "model_wh": [
+        1984,
+        1120
+      ],
+      "historical_postresize_wh": [
+        1984,
+        1120
+      ],
+      "crop_xyxy": [
+        0,
+        0,
+        1960,
+        1092
+      ],
+      "out_wh": [
+        1960,
+        1092
+      ],
+      "exact_2x_wh": [
+        1960,
+        1092
+      ],
+      "archive_files": 301,
+      "archive_hash_exceptions": [],
+      "midframe_inverse_offset_target_xy": [
+        0.0,
+        0.0
+      ],
+      "midframe_inverse_offset_source_xy": [
+        0.0,
+        0.0
+      ],
+      "measured_center_bin_target_xy": [
+        0.0,
+        0.0
+      ],
+      "reflected_extent_right_bottom_target_px": [
+        0,
+        0
+      ],
+      "impulse_peaks": [
+        {
+          "canvas_xy": [
+            280,
+            218
+          ],
+          "peak_stock_then_corrected": [
+            [
+              278,
+              216
+            ],
+            [
+              278,
+              216
+            ]
+          ]
+        },
+        {
+          "canvas_xy": [
+            980,
+            546
+          ],
+          "peak_stock_then_corrected": [
+            [
+              978,
+              544
+            ],
+            [
+              978,
+              544
+            ]
+          ]
+        },
+        {
+          "canvas_xy": [
+            1470,
+            873
+          ],
+          "peak_stock_then_corrected": [
+            [
+              1468,
+              871
+            ],
+            [
+              1468,
+              871
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -42,3 +42,16 @@ progressive_Leaktest_run.log
 outputs_baseline_*/
 outputs_gtcorrupt_*/
 outputs_leaktest_*/
+
+# Corrected Museum campaign host artifacts
+/experiments/corrected_weightmap_campaign_20261203/*_stage[1-4]/
+/experiments/corrected_weightmap_campaign_20261203/E_stage3_retry_preserved_193224/
+/experiments/corrected_weightmap_campaign_20261203/reference_map_samples
+/analysis/corrected_weightmap_campaign_20261203/results/stage[1-4]_*_evaluation/
+/analysis/corrected_weightmap_campaign_20261203/visuals/map_samples/
+/analysis/corrected_weightmap_campaign_20261203/visuals/*/[ABCDE].png
+/analysis/corrected_weightmap_campaign_20261203/visuals/*/GT.png
+/analysis/corrected_weightmap_campaign_20261203/visuals/*/*_crop.png
+/analysis/corrected_weightmap_campaign_20261203/visuals/*/*_absolute_error.png
+/analysis/corrected_weightmap_campaign_20261203/visuals/*/*_redA_greenVariant.png
+/analysis/corrected_weightmap_campaign_20261203/slides/native_comparisons
